@@ -1,0 +1,36 @@
+<div class="card-container">
+    <mat-card>
+        <mat-card-header>
+            <mat-card-title>Lista Productos</mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+
+            <table mat-table [dataSource]="listaCategoria" class="mat-elevation-z8">
+
+                <!--- Note that these columns can be defined in any order.
+                          The actual rendered columns are set as a property on the row definition" -->
+
+                <!-- Position Column nombre-->
+                <ng-container matColumnDef="nombre">
+                    <th mat-header-cell *matHeaderCellDef> Nombre </th>
+                    <td mat-cell *matCellDef="let element"> {{element.nombre}} </td>
+                </ng-container>
+
+                <!-- Name Column descripcion-->
+                <ng-container matColumnDef="descripcion">
+                    <th mat-header-cell *matHeaderCellDef> Descripcion </th>
+                    <td mat-cell *matCellDef="let element"> {{element.descripcion}} </td>
+                </ng-container>
+
+
+
+                <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+                <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+            </table>
+
+
+
+
+        </mat-card-content>
+    </mat-card>
+</div>
