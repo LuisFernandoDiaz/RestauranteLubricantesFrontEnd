@@ -1,0 +1,104 @@
+estructura->
+src/
+│
+├── app/
+│   ├── core/                          # Código que se usa en toda la app (servicios, guards, modelos, interceptores)
+│   │   ├── guards/
+│   │   │   └── auth.guard.ts          # Protege rutas si no hay token
+│   │   ├── interceptors/
+│   │   │   └── token.interceptor.ts   # Agrega el token JWT automáticamente a cada request
+│   │   ├── models/
+│   │   │   ├── usuario.model.ts
+│   │   │   └── nota.model.ts
+│   │   └── services/
+│   │       ├── auth.service.ts        # Maneja login, logout, registro y token
+│   │       └── nota.service.ts        # CRUD para las notas
+│   │
+│   ├── pages/                         # Componentes principales (vistas completas)
+│   │   ├── auth/                      # Todo lo relacionado con autenticación
+│   │   │   ├── login/
+│   │   │   │   ├── login.component.html
+│   │   │   │   ├── login.component.ts
+│   │   │   │   └── login.component.css
+│   │   │   └── register/
+│   │   │       ├── register.component.html
+│   │   │       ├── register.component.ts
+│   │   │       └── register.component.css
+│   │   │
+│   │   └── notas/                     # CRUD de notas
+│   │       ├── lista-notas/
+│   │       │   ├── lista-notas.component.html
+│   │       │   ├── lista-notas.component.ts
+│   │       │   └── lista-notas.component.css
+│   │       ├── crear-nota/
+│   │       │   ├── crear-nota.component.html
+│   │       │   ├── crear-nota.component.ts
+│   │       │   └── crear-nota.component.css
+│   │       └── editar-nota/
+│   │           ├── editar-nota.component.html
+│   │           ├── editar-nota.component.ts
+│   │           └── editar-nota.component.css
+│   │
+│   ├── shared/                        # Componentes y utilidades reutilizables (botones, modales, etc)
+│   │   ├── components/
+│   │   │   ├── navbar/
+│   │   │   │   ├── navbar.component.html
+│   │   │   │   ├── navbar.component.ts
+│   │   │   │   └── navbar.component.css
+│   │   │   └── footer/
+│   │   │       ├── footer.component.html
+│   │   │       ├── footer.component.ts
+│   │   │       └── footer.component.css
+│   │   └── utils/
+│   │       └── token.util.ts          # Funciones auxiliares (decodificar token, etc)
+│   │
+│   ├── app-routing.module.ts          # Rutas de toda la aplicación
+│   ├── app.component.ts
+│   ├── app.component.html
+│   └── app.module.ts
+│
+├── assets/                            # Imágenes, íconos, etc
+│
+└── environments/
+    ├── environment.ts                 # Config local
+    └── environment.prod.ts            # Config para producción
+
+
+
+
+
+
+
+
+
+
+____________________________________________________
+
+
+ng generate component shared/components/navbar
+ng generate guard core/guards/auth
+ng generate interceptor core/interceptors/token
+ng generate interface core/dto/usuario
+ng generate service core/services/auth
+
+
+
+el settings es .ts
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
