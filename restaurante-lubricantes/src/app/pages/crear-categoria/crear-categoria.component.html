@@ -1,0 +1,27 @@
+<div class="container">
+
+    <h2>Crear Nueva Categoría</h2>
+
+    <form (ngSubmit)="guardarCategoria()" #formCat="ngForm">
+        <!--"formCat"-> te da acceso al formulario completo dentro del HTML -->
+
+        <label>Nombre</label>
+        <input type="text" name="nombre" [(ngModel)]="nombre" required placeholder="Ej: Bebidas" />
+        <!--"ngModel"->Conecta el input con la variable nombre (ida y vuelta)-->
+
+        <label>Descripción</label>
+        <textarea rows="3" name="descripcion" [(ngModel)]="descripcion" required
+            placeholder="Ej: Categoría de bebidas frías o calientes"></textarea>
+
+        <div class="buttons">
+            <button type="submit" class="btn-save" [disabled]="formCat.invalid">
+                Guardar Categoría
+            </button>
+
+            <button type="button" class="btn-back" (click)="volver()">
+                ⬅ Regresar
+            </button>
+        </div>
+
+    </form>
+</div>

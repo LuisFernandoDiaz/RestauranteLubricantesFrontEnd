@@ -1,36 +1,38 @@
-<div class="card-container">
-    <mat-card>
-        <mat-card-header>
-            <mat-card-title>Lista Productos</mat-card-title>
-        </mat-card-header>
-        <mat-card-content>
+<div class="container">
 
-            <table mat-table [dataSource]="listaCategoria" class="mat-elevation-z8">
+    <div class="header-row">
+        <h2>Lista de Productos</h2>
 
-                <!--- Note that these columns can be defined in any order.
-                          The actual rendered columns are set as a property on the row definition" -->
+        <button class="btn-crear" (click)="irCrearCategoria()">
+            ➕ Crear Categoría
+        </button>
+    </div>
 
-                <!-- Position Column nombre-->
-                <ng-container matColumnDef="nombre">
-                    <th mat-header-cell *matHeaderCellDef> Nombre </th>
-                    <td mat-cell *matCellDef="let element"> {{element.nombre}} </td>
-                </ng-container>
+    <!-- 🔍 BARRA DE BÚSQUEDA -->
+    <div class="search-box">
+        <input type="text" placeholder="Buscar categoría..." [(ngModel)]="textoBuscar">
+        <button class="btn-buscar" (click)="buscar()">
+            🔎 Buscar
+        </button>
+        <button class="btn-reset" *ngIf="listaBusqueda.length > 0" (click)="limpiarBusqueda()">
+            ✖ Limpiar búsqueda
+        </button>
+    </div>
 
-                <!-- Name Column descripcion-->
-                <ng-container matColumnDef="descripcion">
-                    <th mat-header-cell *matHeaderCellDef> Descripcion </th>
-                    <td mat-cell *matCellDef="let element"> {{element.descripcion}} </td>
-                </ng-container>
+    <table class="tabla">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Descripción</th>
+            </tr>
+        </thead>
 
+        <tbody>
+            <tr *ngFor="let item of listaBusqueda.length > 0 ? listaBusqueda : listaCategoria">
+                <td>{{ item.nombre }}</td>
+                <td>{{ item.descripcion }}</td>
+            </tr>
+        </tbody>
+    </table>
 
-
-                <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
-                <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
-            </table>
-
-
-
-
-        </mat-card-content>
-    </mat-card>
 </div>

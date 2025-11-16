@@ -1,0 +1,105 @@
+.container {
+    width: 90%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.btn-crear {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-crear:hover {
+    background: #0056b3;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabla thead {
+    background: #333;
+    color: white;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.tabla tbody tr:hover {
+    background: #f2f2f2;
+    transition: 0.2s;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.btn-buscar {
+    background: royalblue;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-buscar:hover {
+    background: #1e3ea6;
+}
+
+.btn-reset {
+    background-color: #e63946;
+    /* Rojo suave */
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .2s;
+}
+
+/* Hover */
+.btn-reset:hover {
+    background-color: #b32432;
+    transform: scale(1.05);
+}
+
+/* Active (cuando se hace click) */
+.btn-reset:active {
+    transform: scale(0.95);
+}

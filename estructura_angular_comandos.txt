@@ -1,70 +1,56 @@
-estructura->
 src/
 │
 ├── app/
-│   ├── core/                          # Código que se usa en toda la app (servicios, guards, modelos, interceptores)
-│   │   ├── guards/
-│   │   │   └── auth.guard.ts          # Protege rutas si no hay token
-│   │   ├── interceptors/
-│   │   │   └── token.interceptor.ts   # Agrega el token JWT automáticamente a cada request
-│   │   ├── models/
-│   │   │   ├── usuario.model.ts
-│   │   │   └── nota.model.ts
-│   │   └── services/
-│   │       ├── auth.service.ts        # Maneja login, logout, registro y token
-│   │       └── nota.service.ts        # CRUD para las notas
+│   ├── custom/                          
+│   │   ├── auth.guard.ts
+│   │   ├── auth.interceptor.ts
+│   │   └── validarToken.ts
 │   │
-│   ├── pages/                         # Componentes principales (vistas completas)
-│   │   ├── auth/                      # Todo lo relacionado con autenticación
-│   │   │   ├── login/
-│   │   │   │   ├── login.component.html
-│   │   │   │   ├── login.component.ts
-│   │   │   │   └── login.component.css
-│   │   │   └── register/
-│   │   │       ├── register.component.html
-│   │   │       ├── register.component.ts
-│   │   │       └── register.component.css
+│   ├── interfaces/                        
+│   │   ├── BuscarCategoria.ts
+│   │   ├── Categoria.ts
+│   │   ├── CrearCategoria.ts
+│   │   ├── Login.ts
+│   │   ├── ResponseAcceso.ts
+│   │   ├── ResponseBuscarCategoria.ts
+│   │   ├── ResponseCategoria.ts
+│   │   ├── ResponseCrearCategoria.ts
+│   │   └── Usuario.ts
+│   │
+│   ├── pages/
+│   │   ├── login/
+│   │   │   ├── login.component.html
+│   │   │   ├── login.component.ts
+│   │   │   └── login.component.css
 │   │   │
-│   │   └── notas/                     # CRUD de notas
-│   │       ├── lista-notas/
-│   │       │   ├── lista-notas.component.html
-│   │       │   ├── lista-notas.component.ts
-│   │       │   └── lista-notas.component.css
-│   │       ├── crear-nota/
-│   │       │   ├── crear-nota.component.html
-│   │       │   ├── crear-nota.component.ts
-│   │       │   └── crear-nota.component.css
-│   │       └── editar-nota/
-│   │           ├── editar-nota.component.html
-│   │           ├── editar-nota.component.ts
-│   │           └── editar-nota.component.css
+│   │   ├── registro/
+│   │   │   ├── registro.component.html
+│   │   │   ├── registro.component.ts
+│   │   │   └── registro.component.css
+│   │   │
+│   │   ├── inicio/
+│   │   │   ├── inicio.component.html
+│   │   │   ├── inicio.component.ts
+│   │   │   └── inicio.component.css
+│   │   │
+│   │   └── crear-categoria/
+│   │       ├── crear-categoria.component.html
+│   │       ├── crear-categoria.component.ts
+│   │       └── crear-categoria.component.css
 │   │
-│   ├── shared/                        # Componentes y utilidades reutilizables (botones, modales, etc)
-│   │   ├── components/
-│   │   │   ├── navbar/
-│   │   │   │   ├── navbar.component.html
-│   │   │   │   ├── navbar.component.ts
-│   │   │   │   └── navbar.component.css
-│   │   │   └── footer/
-│   │   │       ├── footer.component.html
-│   │   │       ├── footer.component.ts
-│   │   │       └── footer.component.css
-│   │   └── utils/
-│   │       └── token.util.ts          # Funciones auxiliares (decodificar token, etc)
+│   ├── services/
+│   │   ├── acceso.service.ts
+│   │   └── categoria.service.ts
 │   │
-│   ├── app-routing.module.ts          # Rutas de toda la aplicación
+│   ├── setting/
+│   │   ├── appsettings.ts
+│   │
 │   ├── app.component.ts
 │   ├── app.component.html
-│   └── app.module.ts
-│
-├── assets/                            # Imágenes, íconos, etc
-│
-└── environments/
-    ├── environment.ts                 # Config local
-    └── environment.prod.ts            # Config para producción
-
-
-
+│   ├── app.component.css
+│   ├── app.module.ts
+│   ├── app.config.ts
+│   ├── app.routes.ts
 
 
 

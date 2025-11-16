@@ -4,7 +4,7 @@ import { AccesoService } from '../services/acceso.service';
 import { catchError, map, of } from 'rxjs';
 
 export const authGuard: CanActivateFn = (route, state) => {
-  debugger;
+  // debugger;
   const token = localStorage.getItem("token") || "";
   const router = inject(Router);
 
